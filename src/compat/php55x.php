@@ -12,7 +12,9 @@
  * @license UNLICENSE doc
  * @license https://github.com/inanepain/polyfill/raw/develop/UNLICENSE UNLICENSE
  *
- * @version $Idate$
+ * @version $Id$
+ *
+ * $Date$
  */
 
 /**
@@ -39,3 +41,4 @@ if (!function_exists('array_column')) {
 			return $element[$column_key];
 		}, $array);
 	}
+}

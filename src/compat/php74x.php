@@ -12,7 +12,9 @@
  * @license UNLICENSE doc
  * @license https://github.com/inanepain/polyfill/raw/develop/UNLICENSE UNLICENSE
  *
- * @version $Idate$
+ * @version $Id$
+ *
+ * $Date$
  */
 
 /**
@@ -36,3 +38,4 @@ if (!function_exists('password_algos')) {
 		defined('PASSWORD_ARGON2ID') && $algos[] = PASSWORD_ARGON2ID;
 		return $algos;
 	}
+}

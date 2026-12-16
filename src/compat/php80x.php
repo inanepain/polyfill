@@ -12,7 +12,9 @@
  * @license UNLICENSE doc
  * @license https://github.com/inanepain/polyfill/raw/develop/UNLICENSE UNLICENSE
  *
- * @version $Idate$
+ * @version $Id$
+ *
+ * $Date$
  */
 
 /**
@@ -322,4 +324,5 @@ if (!interface_exists('Stringable')) {
          * @return string
          */
         public function __toString();
- 
+    }
+}
