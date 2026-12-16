@@ -12,13 +12,12 @@
  * @license UNLICENSE doc
  * @license https://github.com/inanepain/polyfill/raw/develop/UNLICENSE UNLICENSE
  *
- * @version $Id$
- * $Date$
+ * @version $Idate$
  */
 
 /**
  * Polyfill: is_countable
- * 
+ *
  * @since 7.3.0
  */
 if (!function_exists('is_countable')) {
@@ -26,7 +25,7 @@ if (!function_exists('is_countable')) {
 	 * Verify that the contents of a variable is a countable value
 	 *
 	 * Verify that the contents of a variable is an array or an object implementing Countable
-	 * 
+	 *
 	 * @link http://www.php.net/manual/en/function.is-countable.php
 	 *
 	 * @param array $value The value to check
@@ -40,7 +39,7 @@ if (!function_exists('is_countable')) {
 
 /**
  * Polyfill: array_key_first
- * 
+ *
  * @since 7.3.0
  */
 if (!function_exists('array_key_first')) {
@@ -48,7 +47,7 @@ if (!function_exists('array_key_first')) {
 	 * Gets the first key of an array
 	 *
 	 * Get the first key of the given array without affecting the internal array pointer.
-	 * 
+	 *
 	 * @link http://www.php.net/manual/en/function.array-key-first.php
 	 *
 	 * @param array $array An array.
@@ -64,7 +63,7 @@ if (!function_exists('array_key_first')) {
 
 /**
  * Polyfill: array_key_last
- * 
+ *
  * @since 7.3.0
  */
 if (!function_exists('array_key_last')) {
@@ -72,7 +71,7 @@ if (!function_exists('array_key_last')) {
 	 * Gets the last key of an array
 	 *
 	 * Get the last key of the given array without affecting the internal array pointer.
-	 * 
+	 *
 	 * @link http://www.php.net/manual/en/function.array-key-last.php
 	 *
 	 * @param array $array An array.
@@ -83,4 +82,3 @@ if (!function_exists('array_key_last')) {
 		if (is_array($array) && !empty($array)) return key(array_slice($array, -1, 1, true));
 		return null;
 	}
-}

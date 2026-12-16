@@ -12,13 +12,12 @@
  * @license UNLICENSE doc
  * @license https://github.com/inanepain/polyfill/raw/develop/UNLICENSE UNLICENSE
  *
- * @version $Id$
- * $Date$
+ * @version $Idate$
  */
 
 /**
  * Polyfill: password_algos
- * 
+ *
  * @since 7.4.0
  */
 if (!function_exists('password_algos')) {
@@ -26,7 +25,7 @@ if (!function_exists('password_algos')) {
 	 * Get available password hashing algorithm IDs
 	 *
 	 * Returns a complete list of all registered password hashing algorithm IDs as an array of strings.
-	 * 
+	 *
 	 * @link http://www.php.net/manual/en/function.password-algos.php
 	 *
 	 * @return array Returns the available password hashing algorithm IDs.
@@ -37,4 +36,3 @@ if (!function_exists('password_algos')) {
 		defined('PASSWORD_ARGON2ID') && $algos[] = PASSWORD_ARGON2ID;
 		return $algos;
 	}
-}

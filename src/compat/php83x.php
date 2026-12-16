@@ -8,6 +8,7 @@
  * PHP version 5.5
  *
  * @version $Id$
+ *
  * $Date$
  * @license UNLICENSE doc
  * @license https://github.com/inanepain/polyfill/raw/develop/UNLICENSE UNLICENSE
