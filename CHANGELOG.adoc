@@ -24,10 +24,12 @@
 :revremark: -dev
 :version-label: Unconfirmed
 
-* *new* php 8.3
+* *new* php 8.3 polyfills
+* *new* php 8.4 polyfills
+* *new* `ValueError` and `UnhandledMatchError` classes (php 8.0)
+* *fix*: `PhpToken::is` no longer uses union types.
 * stubs:
 ** php 8.2
-** php 8.4
 ** php 8.5
 
 :leveloffset!:

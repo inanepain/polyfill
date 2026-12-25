@@ -49,23 +49,27 @@ composer require {pkg-id}
 
 Various Polyfill functions for php backwards compatibility.
 
+Each polyfill is only declared when the running version of PHP does not already provide it.
+
 .polyfill todo list
+* [ ] the `boolval`, `json_last_error_msg` and `hash_pbkdf2` functions introduced in PHP 5.5;
 * [ ] the `is_iterable` function introduced in PHP 7.1;
-* [ ] the `enum_exists` function introduced in PHP 8.1;
 * [ ] the `spl_object_id` and `stream_isatty` functions introduced in PHP 7.2;
 * [ ] the `hrtime` function introduced in PHP 7.3;
-* [ ] the `get_mangled_object_vars`, `mb_str_split` and `password_algos` functions introduced in PHP 7.4;
-* [ ] the fdiv function introduced in PHP 8.0;
-* [ ] the `get_debug_type` function introduced in PHP 8.0;
-* [ ] the `get_resource_id` function introduced in PHP 8.0;
+* [ ] the `get_mangled_object_vars` and `mb_str_split` functions introduced in PHP 7.4;
+* [ ] the `fdiv`, `get_debug_type` and `get_resource_id` functions introduced in PHP 8.0;
 * [ ] the `Attribute` class introduced in PHP 8.0;
-* [x] the `array_column`, boolval, json_last_error_msg and hash_pbkdf2 functions introduced in PHP 5.5;
-* [x] the `PhpToken` class introduced in PHP 8.0 when * [ ] the tokenizer extension is enabled;
-* [x] the `Stringable` interface introduced in PHP 8.0;
-* [x] the `is_countable` function introduced in PHP 7.3;
+* [ ] the `enum_exists` function introduced in PHP 8.1;
+* [x] the `array_column` function introduced in PHP 5.5 (the `$index_key` parameter is ignored);
+* [x] the `is_countable`, `array_key_first` and `array_key_last` functions introduced in PHP 7.3;
+* [x] the `password_algos` function introduced in PHP 7.4;
+* [x] the `str_contains`, `str_starts_with` and `str_ends_with` functions introduced in PHP 8.0;
+* [x] the `Stringable` interface and the `PhpToken`, `ValueError` and `UnhandledMatchError` classes introduced in PHP 8.0;
 * [x] the `array_is_list` function introduced in PHP 8.1;
-* [x] the `array_key_first` and `array_key_last` functions introduced in PHP 7.3;
-* [x] the `str_contains` function introduced in PHP 8.0;
-* [x] the `str_starts_with` and `str_ends_with` functions introduced in PHP 8.0;
+* [x] the `json_validate`, `mb_str_pad`, `str_increment`, `str_decrement`, `stream_context_set_options`, `ldap_exop_sync` and `ldap_connect_wallet` functions introduced in PHP 8.3;
+* [x] the `mb_ucfirst`, `mb_lcfirst`, `mb_trim`, `mb_ltrim`, `mb_rtrim`, `array_find`, `array_find_key`, `array_any`, `array_all`, `fpow`, `bcdivmod` and `grapheme_str_split` functions introduced in PHP 8.4;
+* [x] the `FILTER_VALIDATE_BOOL` constant introduced in PHP 8.0.
+
+NOTE: `bcdivmod` requires the `bcmath` extension.
 
 :leveloffset!:
